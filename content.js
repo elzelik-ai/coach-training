@@ -207,7 +207,7 @@
       css.href = 'admin/admin.css?v=2';
       document.head.append(css);
       const js = document.createElement('script');
-      js.src = 'admin/admin.js?v=2';
+      js.src = 'admin/admin.js?v=3';
       document.body.append(js);
     }
   }

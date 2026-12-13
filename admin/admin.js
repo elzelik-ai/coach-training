@@ -195,9 +195,14 @@
         email,
         options: { shouldCreateUser: false, emailRedirectTo: location.href.split('#')[0] }
       });
-      out.textContent = error
-        ? 'המייל הזה לא רשום כמנהל של האתר.'
-        : 'שלחנו לך קישור. פתחו את המייל ולחצו עליו. אחרי הכניסה אפשר לקבוע סיסמה בלשונית "פרטי קשר וצבעים".';
+      let msg = 'שלחנו לך קישור. פתחו את המייל במחשב הזה, ולחצו על הקישור פעם אחת. אחרי הכניסה כדאי לקבוע סיסמה בלשונית "פרטי קשר וצבעים", והדפדפן יזכור אתכם.';
+      if (error) {
+        const t = ((error.code || '') + ' ' + (error.message || '')).toLowerCase();
+        if (t.includes('signup') || t.includes('otp_disabled') || t.includes('not found')) msg = 'המייל הזה לא רשום כמנהל של האתר. בדקו שכתבתם את המייל הראשי שלכם, בלי טעות.';
+        else if (t.includes('rate') || t.includes('seconds') || error.status === 429) msg = 'כבר נשלח קישור לפני רגע. חכו דקה או שתיים, ובדקו את המייל (גם בקידומי מכירות ובספאם).';
+        else msg = 'לא הצלחנו לשלוח קישור כרגע. נסו שוב בעוד דקה.';
+      }
+      out.textContent = msg;
     });
   }
 
@@ -512,7 +517,10 @@
     return;
   }
   const { data } = await sb.auth.getSession();
-  if (data.session) renderApp(); else renderLogin();
+  // קישור שכבר נוצל או שפג תוקפו: מסבירים במקום מסך ריק
+  const linkErr = /error_code=otp_expired|error=access_denied/.test(location.hash + location.search);
+  if (linkErr) history.replaceState(null, '', location.pathname + '?admin');
+  if (data.session) renderApp(); else renderLogin(linkErr ? 'הקישור הזה כבר נוצל או שפג תוקפו. בקשו קישור חדש, ולחצו עליו פעם אחת, במחשב הזה.' : '');
   sb.auth.onAuthStateChange((event, session) => {
     if (event === 'SIGNED_IN' && session && !root.querySelector('.adm-top')) renderApp();
   });
