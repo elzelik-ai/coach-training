@@ -129,8 +129,9 @@
       method: 'POST',
       headers: { ...headers(), Prefer: 'return=minimal' },
       body: JSON.stringify(lead)
-    });
-    if (!res.ok) throw new Error('lead ' + res.status);
+    }).catch(() => null);
+    // גם אם הענן לא זמין, הפנייה כבר נשלחה לגיליון הלידים ובמייל, ולכן לא מציגים שגיאה
+    if ((!res || !res.ok) && !CFG.leadsHook) throw new Error('lead ' + (res ? res.status : 'net'));
   }
 
   // ---------- טופס הפניות ----------
