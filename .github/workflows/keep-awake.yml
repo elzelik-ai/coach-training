@@ -1,17 +1,24 @@
-# ביקור אוטומטי פעם בשבוע, כדי שהפרויקט החינמי ב-Supabase לא ייכנס להשהיה.
+# ביקור אוטומטי פעמיים ביום, כדי שהפרויקט החינמי ב-Supabase לא ייכנס להשהיה.
+# בכל ביקור יש שלוש פניות: קריאת תוכן, טבלת הפניות ובדיקת שירות הכניסה. אם אחת מהן נכשלת, ההרצה נכשלת.
 name: keep-supabase-awake
 on:
   schedule:
-    - cron: "0 7 * * 0,3"   # ימי ראשון ורביעי ב-07:00 UTC
+    - cron: "17 5 * * *"    # כל יום ב-05:17 UTC
+    - cron: "43 16 * * *"   # כל יום ב-16:43 UTC
   workflow_dispatch:
 jobs:
   ping:
     runs-on: ubuntu-latest
     steps:
       - name: Ping Supabase
+        env:
+          URL: https://tybldahjoojzbdrhrdvu.supabase.co
+          KEY: sb_publishable_E9jo4r1WcTBSTsm20fqcfw_fhXS1Ssp
         run: |
-          code=$(curl -s -o /dev/null -w "%{http_code}" \
-            "https://tybldahjoojzbdrhrdvu.supabase.co/rest/v1/site_content?select=key&limit=1" \
-            -H "apikey: sb_publishable_E9jo4r1WcTBSTsm20fqcfw_fhXS1Ssp")
-          echo "status $code"
-          test "$code" = "200"
+          fail=0
+          for path in "rest/v1/site_content?select=key&limit=1" "auth/v1/health"; do
+            code=$(curl -s -o /dev/null -w "%{http_code}" --retry 3 --retry-delay 20 "$URL/$path" -H "apikey: $KEY")
+            echo "$path -> $code"
+            [ "$code" = "200" ] || fail=1
+          done
+          exit $fail
