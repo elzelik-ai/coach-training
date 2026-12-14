@@ -172,7 +172,7 @@
           <label class="adm-field"><span>סיסמה</span><input type="password" name="password" autocomplete="current-password" dir="ltr"></label>
           <button class="adm-btn adm-btn--yellow adm-btn--wide" type="submit">כניסה</button>
           <p class="adm-login__note" role="status">${esc(note || '')}</p>
-          <button class="adm-link adm-link--btn" type="button" data-magic>כניסה ראשונה או שכחתי סיסמה? שלחו לי קישור למייל</button>
+          <button class="adm-link adm-link--btn" type="button" data-magic>שכחתי סיסמה, או כניסה ראשונה: שלחו לי קישור למייל</button>
           <a class="adm-link" href="index.html">חזרה לאתר</a>
         </form>
       </div>`;
@@ -222,6 +222,7 @@
         <div class="adm-top__brand"><span class="adm-top__mark"></span><span>אזור ניהול</span><b>${esc(brand())}</b></div>
         <div class="adm-top__actions">
           <button class="adm-btn adm-btn--ghost adm-btn--sm" data-act="view">צפייה באתר</button>
+          ${S.LIVE ? '<button class="adm-btn adm-btn--ghost adm-btn--sm" data-act="pass">סיסמה</button>' : ''}
           ${S.LIVE ? '<button class="adm-btn adm-btn--ghost adm-btn--sm" data-act="logout">יציאה</button>' : ''}
         </div>
       </header>
@@ -245,11 +246,24 @@
     root.addEventListener('click', async e => {
       const act = e.target.closest('[data-act]')?.dataset.act;
       if (act === 'view') closeAdmin();
+      if (act === 'pass') openPass();
       if (act === 'logout') { await sb.auth.signOut(); location.href = 'index.html'; }
       if (act === 'save') save();
       if (act === 'discard') { location.reload(); }
     });
     show(tab);
+  }
+
+  // פותח את לשונית ההגדרות וגולל לקביעת סיסמה
+  function openPass(note) {
+    show('settings');
+    const box = root.querySelector('.adm-pass');
+    if (!box) return;
+    const sec = box.closest('section');
+    sec.scrollIntoView({ behavior: 'smooth', block: 'start' });
+    sec.classList.add('adm-flash');
+    if (note) toast(note);
+    setTimeout(() => box.p1.focus({ preventScroll: true }), 400);
   }
 
   function closeAdmin() {
@@ -477,7 +491,7 @@
         </div>
       </section>
       ${S.LIVE ? `<section class="adm-card adm-group adm-group--flat"><h3>סיסמה לכניסה</h3>
-        <p class="adm-hint">קובעים סיסמה פעם אחת, ומעכשיו נכנסים עם מייל וסיסמה, בלי לחכות לקישור.</p>
+        <p class="adm-hint">קובעים או מחליפים סיסמה כאן. כשהדפדפן שואל אם לשמור אותה, לוחצים "שמור", ומעכשיו הכניסה אוטומטית. שכחתם? במסך הכניסה לוחצים "שכחתי סיסמה", נכנסים עם הקישור, וחוזרים לכאן.</p>
         <form class="adm-pass" autocomplete="on">
           <input type="email" name="username" autocomplete="username" hidden>
           <label class="adm-field"><span>סיסמה חדשה (לפחות 8 תווים)</span><input type="password" name="p1" autocomplete="new-password" dir="ltr" minlength="8"></label>
@@ -508,6 +522,8 @@
     renderApp();
     return;
   }
+  // נכנסו עכשיו מקישור במייל? אחרי הכניסה מובילים ישר לקביעת סיסמה
+  const viaLink = /access_token|type=(magiclink|recovery|signup)/.test(location.hash);
   root.innerHTML = '<div class="adm-login"><p class="adm-empty">טוען...</p></div>';
   try {
     await loadScript(SUPABASE_JS);
@@ -520,8 +536,9 @@
   // קישור שכבר נוצל או שפג תוקפו: מסבירים במקום מסך ריק
   const linkErr = /error_code=otp_expired|error=access_denied/.test(location.hash + location.search);
   if (linkErr) history.replaceState(null, '', location.pathname + '?admin');
-  if (data.session) renderApp(); else renderLogin(linkErr ? 'הקישור הזה כבר נוצל או שפג תוקפו. בקשו קישור חדש, ולחצו עליו פעם אחת, במחשב הזה.' : '');
+  if (data.session) { renderApp(); if (viaLink) openPass('נכנסת עם קישור. כאן קובעים סיסמה, כדי שבפעם הבאה הכניסה תהיה מיידית.'); }
+  else renderLogin(linkErr ? 'הקישור הזה כבר נוצל או שפג תוקפו. בקשו קישור חדש, ולחצו עליו פעם אחת, במחשב הזה.' : '');
   sb.auth.onAuthStateChange((event, session) => {
-    if (event === 'SIGNED_IN' && session && !root.querySelector('.adm-top')) renderApp();
+    if (event === 'SIGNED_IN' && session && !root.querySelector('.adm-top')) { renderApp(); if (viaLink) openPass('נכנסת עם קישור. כאן קובעים סיסמה, כדי שבפעם הבאה הכניסה תהיה מיידית.'); }
   });
 })();
