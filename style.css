@@ -434,9 +434,13 @@ section[id] { scroll-margin-top: 90px; }
 .lightbox__close { position: sticky; top: 8px; float: left; margin: 8px; width: 44px; height: 44px; border: 0; border-radius: 50%; background: var(--ink); color: #fff; font-size: 26px; cursor: pointer; }
 
 /* גופים שעבדנו איתם */
-.clients { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(190px, 1fr)); gap: 18px; }
-.client { display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 14px; min-height: 190px; padding: 22px 18px; text-align: center; background: #fff; border: 1px solid var(--line); border-radius: 24px; font-weight: 700; font-size: 16px; line-height: 1.4; color: var(--ink); }
-.client img { height: 92px; width: auto; max-width: 140px; object-fit: contain; }
-.client__mark { display: grid; place-items: center; width: 92px; height: 92px; border-radius: 50%; background: var(--pastel-b); color: var(--teal-d); }
-.client__mark svg { width: 42px; height: 42px; }
-@media (max-width: 560px) { .clients { grid-template-columns: 1fr 1fr; gap: 12px; } .client { min-height: 170px; padding: 16px 12px; font-size: 15px; } .client img, .client__mark { height: 72px; } .client__mark { width: 72px; } }
+.clients { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(180px, 1fr)); gap: 16px; }
+.client { display: flex; flex-direction: column; align-items: center; justify-content: flex-start; gap: 12px; padding: 20px 14px 18px; text-align: center; background: #fff; border: 1px solid var(--line); border-radius: 20px; }
+.client__logo { display: grid; place-items: center; height: 96px; width: 100%; }
+.client__logo img { max-height: 96px; max-width: 100%; width: auto; height: auto; object-fit: contain; }
+.client__name { font-weight: 700; font-size: 16px; line-height: 1.4; color: var(--ink); }
+.client__mark { display: grid; place-items: center; width: 80px; height: 80px; border-radius: 50%; background: var(--pastel-b); color: var(--teal-d); }
+.client__mark svg { width: 38px; height: 38px; }
+.clients__sub { margin: 48px 0 18px; text-align: center; font-size: 22px; font-weight: 800; color: var(--ink); }
+.clients--partners { max-width: 760px; margin-inline: auto; }
+@media (max-width: 560px) { .clients { grid-template-columns: 1fr 1fr; gap: 10px; } .client { padding: 14px 10px; } .client__logo { height: 72px; } .client__logo img { max-height: 72px; } .client__name { font-size: 15px; } .client__mark { width: 64px; height: 64px; } }
