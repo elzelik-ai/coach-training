@@ -22,11 +22,11 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Heebo:wght@400;500;700;800&family=Rubik:wght@700;800;900&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="style.css?v=10">
+  <link rel="stylesheet" href="style.css?v=11">
   <script>document.documentElement.classList.add('js');</script>
   <script src="config.js?v=3"></script>
   <script src="content.js?v=10" defer></script>
-  <script src="script.js?v=3" defer></script>
+  <script src="script.js?v=4" defer></script>
 </head>
 <body>
 
@@ -140,6 +140,81 @@
           <span class="eyebrow" data-edit="res.eyebrow" data-label="תווית מעל הכותרת">מה מספרות המשפחות</span>
           <h2 class="title"><span data-edit="res.title1" data-label="כותרת, התחלה">ככה זה נראה</span> <em data-edit="res.title2" data-label="כותרת, מילים מודגשות">כשהשיטה עובדת</em></h2>
         </div>
+        <!-- סרטונים: התחלה -->
+        <ul class="vids">
+          <li class="vid rv">
+            <button class="vid__open" type="button" data-video="assets/video/mozes.mp4" aria-label="ניגון ההמלצה של יעקב מוזס"><img src="assets/video/mozes.jpg" alt="יעקב מוזס" width="720" height="405" loading="lazy"><span class="vid__play"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5.5v13l11-6.5z"/></svg></span><span class="vid__time">1:29</span></button>
+            <p class="vid__quote" data-edit="vid.mozes.q" data-label="סרטון 1, משפט">לא הייתי גומר את החודש, והיום כבר כמה חודשים שאני גומר את החודש.</p>
+            <p class="vid__name" data-edit="vid.mozes.n" data-label="סרטון 1, שם">יעקב מוזס, כרמיאל</p>
+          </li>
+          <li class="vid rv">
+            <button class="vid__open" type="button" data-video="assets/video/bashari.mp4" aria-label="ניגון ההמלצה של משה בשארי"><img src="assets/video/bashari.jpg" alt="משה בשארי" width="720" height="405" loading="lazy"><span class="vid__play"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5.5v13l11-6.5z"/></svg></span><span class="vid__time">1:06</span></button>
+            <p class="vid__quote" data-edit="vid.bashari.q" data-label="סרטון 2, משפט">ואני רואה שאנחנו כבר לא במינוס.</p>
+            <p class="vid__name" data-edit="vid.bashari.n" data-label="סרטון 2, שם">משה בשארי, אלעד</p>
+          </li>
+          <li class="vid rv">
+            <button class="vid__open" type="button" data-video="assets/video/kaufman.mp4" aria-label="ניגון ההמלצה של יחיאל קאופמן"><img src="assets/video/kaufman.jpg" alt="יחיאל קאופמן" width="720" height="405" loading="lazy"><span class="vid__play"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5.5v13l11-6.5z"/></svg></span><span class="vid__time">2:14</span></button>
+            <p class="vid__quote" data-edit="vid.kaufman.q" data-label="סרטון 3, משפט">אני הולך לקניות עם 600 שקל בשבוע, שלפני זה הייתי קונה ב-1,200, 1,300, 1,400 ולפעמים גם יותר.</p>
+            <p class="vid__name" data-edit="vid.kaufman.n" data-label="סרטון 3, שם">יחיאל קאופמן, חיפה</p>
+          </li>
+          <li class="vid rv">
+            <button class="vid__open" type="button" data-video="assets/video/cohen.mp4" aria-label="ניגון ההמלצה של חגי כהן"><img src="assets/video/cohen.jpg" alt="חגי כהן" width="720" height="405" loading="lazy"><span class="vid__play"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5.5v13l11-6.5z"/></svg></span><span class="vid__time">1:16</span></button>
+            <p class="vid__quote" data-edit="vid.cohen.q" data-label="סרטון 4, משפט">מצאתי עוד עשרת אלפים שקל… לא ידעתי שיש דברים כאלה בכלל.</p>
+            <p class="vid__name" data-edit="vid.cohen.n" data-label="סרטון 4, שם">חגי כהן, אלעד</p>
+          </li>
+          <li class="vid rv">
+            <button class="vid__open" type="button" data-video="assets/video/epstein.mp4" aria-label="ניגון ההמלצה של טוביה אפשטיין"><img src="assets/video/epstein.jpg" alt="טוביה אפשטיין" width="720" height="405" loading="lazy"><span class="vid__play"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5.5v13l11-6.5z"/></svg></span><span class="vid__time">1:21</span></button>
+            <p class="vid__quote" data-edit="vid.epstein.q" data-label="סרטון 5, משפט">כל חודש נשאר לי לפחות כמה מאות שקלים טובים.</p>
+            <p class="vid__name" data-edit="vid.epstein.n" data-label="סרטון 5, שם">טוביה אפשטיין, חיפה</p>
+          </li>
+          <li class="vid rv">
+            <button class="vid__open" type="button" data-video="assets/video/nehorai.mp4" aria-label="ניגון ההמלצה של הרב שמעון בנימין נהוראי"><img src="assets/video/nehorai.jpg" alt="הרב שמעון בנימין נהוראי" width="720" height="405" loading="lazy"><span class="vid__play"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5.5v13l11-6.5z"/></svg></span><span class="vid__time">1:40</span></button>
+            <p class="vid__quote" data-edit="vid.nehorai.q" data-label="סרטון 6, משפט">החשבונות בסדר, אני מתכנן את החיים קודם.</p>
+            <p class="vid__name" data-edit="vid.nehorai.n" data-label="סרטון 6, שם">הרב שמעון בנימין נהוראי, חיפה</p>
+          </li>
+          <li class="vid rv">
+            <button class="vid__open" type="button" data-video="assets/video/klein.mp4" aria-label="ניגון ההמלצה של הרב משה קליין"><img src="assets/video/klein.jpg" alt="הרב משה קליין" width="720" height="405" loading="lazy"><span class="vid__play"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5.5v13l11-6.5z"/></svg></span><span class="vid__time">1:28</span></button>
+            <p class="vid__quote" data-edit="vid.klein.q" data-label="סרטון 7, משפט">הצלחנו אפילו לשים כבר איזשהו סכום בצד, דבר שבכלל לא היינו בכיוון עד היום.</p>
+            <p class="vid__name" data-edit="vid.klein.n" data-label="סרטון 7, שם">הרב משה קליין, חיפה</p>
+          </li>
+          <li class="vid rv">
+            <button class="vid__open" type="button" data-video="assets/video/eliyahu.mp4" aria-label="ניגון ההמלצה של יוסף אליהו"><img src="assets/video/eliyahu.jpg" alt="יוסף אליהו" width="720" height="405" loading="lazy"><span class="vid__play"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5.5v13l11-6.5z"/></svg></span><span class="vid__time">1:38</span></button>
+            <p class="vid__quote" data-edit="vid.eliyahu.q" data-label="סרטון 8, משפט">וגם התחושה הזאת שהנה הצלחתי, והנה יש לי את הכלים.</p>
+            <p class="vid__name" data-edit="vid.eliyahu.n" data-label="סרטון 8, שם">יוסף אליהו, כרמיאל</p>
+          </li>
+          <li class="vid rv">
+            <button class="vid__open" type="button" data-video="assets/video/trabelsi.mp4" aria-label="ניגון ההמלצה של הרב אלימלך טרבלסי"><img src="assets/video/trabelsi.jpg" alt="הרב אלימלך טרבלסי" width="720" height="405" loading="lazy"><span class="vid__play"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5.5v13l11-6.5z"/></svg></span><span class="vid__time">0:58</span></button>
+            <p class="vid__quote" data-edit="vid.trabelsi.q" data-label="סרטון 9, משפט">מסוף חודש נוצר לי כסף בצד בעקבות הקורס.</p>
+            <p class="vid__name" data-edit="vid.trabelsi.n" data-label="סרטון 9, שם">הרב אלימלך טרבלסי, חיפה</p>
+          </li>
+          <li class="vid rv">
+            <button class="vid__open" type="button" data-video="assets/video/haker.mp4" aria-label="ניגון ההמלצה של אריאל הקר"><img src="assets/video/haker.jpg" alt="אריאל הקר" width="720" height="405" loading="lazy"><span class="vid__play"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5.5v13l11-6.5z"/></svg></span><span class="vid__time">1:13</span></button>
+            <p class="vid__quote" data-edit="vid.haker.q" data-label="סרטון 10, משפט">דווקא אלו שחושבים שהם לא צריכים, תבואו.</p>
+            <p class="vid__name" data-edit="vid.haker.n" data-label="סרטון 10, שם">אריאל הקר, אלעד</p>
+          </li>
+          <li class="vid rv">
+            <button class="vid__open" type="button" data-video="assets/video/eichel.mp4" aria-label="ניגון ההמלצה של אריה אייכל"><img src="assets/video/eichel.jpg" alt="אריה אייכל" width="720" height="405" loading="lazy"><span class="vid__play"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5.5v13l11-6.5z"/></svg></span><span class="vid__time">1:14</span></button>
+            <p class="vid__quote" data-edit="vid.eichel.q" data-label="סרטון 11, משפט">הקורס עזר לי לשים את הדברים יותר במקום הנכון.</p>
+            <p class="vid__name" data-edit="vid.eichel.n" data-label="סרטון 11, שם">אריה אייכל, אלעד</p>
+          </li>
+          <li class="vid rv">
+            <button class="vid__open" type="button" data-video="assets/video/torati.mp4" aria-label="ניגון ההמלצה של הרב מאיר תורתי"><img src="assets/video/torati.jpg" alt="הרב מאיר תורתי" width="720" height="405" loading="lazy"><span class="vid__play"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5.5v13l11-6.5z"/></svg></span><span class="vid__time">1:15</span></button>
+            <p class="vid__quote" data-edit="vid.torati.q" data-label="סרטון 12, משפט">היום אני יודע איפה אני נמצא, אני יודע כמה אני צריך עוד להשיג כדי לנהל את הכלכלה של הבית שלי.</p>
+            <p class="vid__name" data-edit="vid.torati.n" data-label="סרטון 12, שם">הרב מאיר תורתי, חיפה</p>
+          </li>
+          <li class="vid rv">
+            <button class="vid__open" type="button" data-video="assets/video/glasner.mp4" aria-label="ניגון ההמלצה של יצחק אילסנר"><img src="assets/video/glasner.jpg" alt="יצחק אילסנר" width="720" height="405" loading="lazy"><span class="vid__play"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5.5v13l11-6.5z"/></svg></span><span class="vid__time">1:12</span></button>
+            <p class="vid__quote" data-edit="vid.glasner.q" data-label="סרטון 13, משפט">כל אדם חייב לדעת את סך כל ההוצאות שלו וסך כל ההכנסות שלו.</p>
+            <p class="vid__name" data-edit="vid.glasner.n" data-label="סרטון 13, שם">יצחק אילסנר, אלעד</p>
+          </li>
+          <li class="vid rv">
+            <button class="vid__open" type="button" data-video="assets/video/bruner.mp4" aria-label="ניגון ההמלצה של נתנאל דוד ברונר"><img src="assets/video/bruner.jpg" alt="נתנאל דוד ברונר" width="720" height="405" loading="lazy"><span class="vid__play"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5.5v13l11-6.5z"/></svg></span><span class="vid__time">1:00</span></button>
+            <p class="vid__quote" data-edit="vid.bruner.q" data-label="סרטון 14, משפט">אתה חי ברווחות, אבל אתה חי בצורה מושכלת.</p>
+            <p class="vid__name" data-edit="vid.bruner.n" data-label="סרטון 14, שם">נתנאל דוד ברונר, כרמיאל</p>
+          </li>
+        </ul>
+        <p class="vids__foot"><button class="btn btn--outline vids__more" type="button"><span data-edit="vids.more" data-label="כפתור עוד סרטונים">לעוד 8 המלצות מצולמות</span></button></p>
+        <!-- סרטונים: סוף -->
         <div class="quotes">
           <figure class="quote quote--a rv"><p data-edit="q1" data-label="עדות 1" data-type="long">היום אני חי בפלוס. סגרתי את כל החובות שהיו לי, וכמובן את המינוס בבנק.</p><figcaption data-edit="q1w" data-label="עדות 1, מי">יוסי · אחרי שנים של הלוואות</figcaption></figure>
           <figure class="quote quote--b rv"><p data-edit="q2" data-label="עדות 2" data-type="long">בזכות התוכנית מצאתי 2,000 ש"ח בחודש, שהתחלתי לשים בחיסכון.</p><figcaption data-edit="q2w" data-label="עדות 2, מי">דוד · כסף שהתבזבז על השוטף</figcaption></figure>
@@ -155,7 +230,7 @@
           <h3 data-edit="res.shots_title" data-label="כותרת צילומי המסך">ככה זה נראה אצלם, מילה במילה</h3>
           <p data-edit="res.shots_sub" data-label="משפט מתחת לכותרת צילומי המסך">צילומי מסך מתוך הודעות ומשובים של משתתפים בקורס ובליווי האישי. לחצו על צילום כדי להגדיל.</p>
         </div>
-        <div class="shots"><button class="shot" type="button" aria-label="הגדלת צילום מסך 21"><img src="assets/testi/t21.jpg" alt="צילום מסך של המלצה מתלמיד או לקוח" loading="lazy"></button><button class="shot" type="button" aria-label="הגדלת צילום מסך 22"><img src="assets/testi/t22.jpg" alt="צילום מסך של המלצה מתלמיד או לקוח" loading="lazy"></button><button class="shot" type="button" aria-label="הגדלת צילום מסך 23"><img src="assets/testi/t23.jpg" alt="צילום מסך של המלצה מתלמיד או לקוח" loading="lazy"></button><button class="shot" type="button" aria-label="הגדלת צילום מסך 1"><img src="assets/testi/t01.jpg" alt="צילום מסך של המלצה מתלמיד או לקוח" loading="lazy"></button><button class="shot" type="button" aria-label="הגדלת צילום מסך 2"><img src="assets/testi/t02.jpg" alt="צילום מסך של המלצה מתלמיד או לקוח" loading="lazy"></button><button class="shot" type="button" aria-label="הגדלת צילום מסך 3"><img src="assets/testi/t03.jpg" alt="צילום מסך של המלצה מתלמיד או לקוח" loading="lazy"></button><button class="shot" type="button" aria-label="הגדלת צילום מסך 4"><img src="assets/testi/t04.jpg" alt="צילום מסך של המלצה מתלמיד או לקוח" loading="lazy"></button><button class="shot" type="button" aria-label="הגדלת צילום מסך 6"><img src="assets/testi/t06.jpg" alt="צילום מסך של המלצה מתלמיד או לקוח" loading="lazy"></button><button class="shot" type="button" aria-label="הגדלת צילום מסך 7"><img src="assets/testi/t07.jpg" alt="צילום מסך של המלצה מתלמיד או לקוח" loading="lazy"></button><button class="shot" type="button" aria-label="הגדלת צילום מסך 9"><img src="assets/testi/t09.jpg" alt="צילום מסך של המלצה מתלמיד או לקוח" loading="lazy"></button><button class="shot" type="button" aria-label="הגדלת צילום מסך 10"><img src="assets/testi/t10.jpg" alt="צילום מסך של המלצה מתלמיד או לקוח" loading="lazy"></button><button class="shot" type="button" aria-label="הגדלת צילום מסך 11"><img src="assets/testi/t11.jpg" alt="צילום מסך של המלצה מתלמיד או לקוח" loading="lazy"></button><button class="shot" type="button" aria-label="הגדלת צילום מסך 15"><img src="assets/testi/t15.jpg" alt="צילום מסך של המלצה מתלמיד או לקוח" loading="lazy"></button><button class="shot" type="button" aria-label="הגדלת צילום מסך 16"><img src="assets/testi/t16.jpg" alt="צילום מסך של המלצה מתלמיד או לקוח" loading="lazy"></button><button class="shot" type="button" aria-label="הגדלת צילום מסך 17"><img src="assets/testi/t17.jpg" alt="צילום מסך של המלצה מתלמיד או לקוח" loading="lazy"></button><button class="shot" type="button" aria-label="הגדלת צילום מסך 18"><img src="assets/testi/t18.jpg" alt="צילום מסך של המלצה מתלמיד או לקוח" loading="lazy"></button><button class="shot" type="button" aria-label="הגדלת צילום מסך 19"><img src="assets/testi/t19.jpg" alt="צילום מסך של המלצה מתלמיד או לקוח" loading="lazy"></button><button class="shot" type="button" aria-label="הגדלת צילום מסך 20"><img src="assets/testi/t20.jpg" alt="צילום מסך של המלצה מתלמיד או לקוח" loading="lazy"></button></div>
+        <div class="shots"><button class="shot" type="button" aria-label="הגדלת צילום מסך 24"><img src="assets/testi/t24.jpg" alt="צילום מסך של המלצה מתלמיד או לקוח" loading="lazy"></button><button class="shot" type="button" aria-label="הגדלת צילום מסך 25"><img src="assets/testi/t25.jpg" alt="צילום מסך של המלצה מתלמיד או לקוח" loading="lazy"></button><button class="shot" type="button" aria-label="הגדלת צילום מסך 21"><img src="assets/testi/t21.jpg" alt="צילום מסך של המלצה מתלמיד או לקוח" loading="lazy"></button><button class="shot" type="button" aria-label="הגדלת צילום מסך 22"><img src="assets/testi/t22.jpg" alt="צילום מסך של המלצה מתלמיד או לקוח" loading="lazy"></button><button class="shot" type="button" aria-label="הגדלת צילום מסך 23"><img src="assets/testi/t23.jpg" alt="צילום מסך של המלצה מתלמיד או לקוח" loading="lazy"></button><button class="shot" type="button" aria-label="הגדלת צילום מסך 1"><img src="assets/testi/t01.jpg" alt="צילום מסך של המלצה מתלמיד או לקוח" loading="lazy"></button><button class="shot" type="button" aria-label="הגדלת צילום מסך 2"><img src="assets/testi/t02.jpg" alt="צילום מסך של המלצה מתלמיד או לקוח" loading="lazy"></button><button class="shot" type="button" aria-label="הגדלת צילום מסך 3"><img src="assets/testi/t03.jpg" alt="צילום מסך של המלצה מתלמיד או לקוח" loading="lazy"></button><button class="shot" type="button" aria-label="הגדלת צילום מסך 4"><img src="assets/testi/t04.jpg" alt="צילום מסך של המלצה מתלמיד או לקוח" loading="lazy"></button><button class="shot" type="button" aria-label="הגדלת צילום מסך 6"><img src="assets/testi/t06.jpg" alt="צילום מסך של המלצה מתלמיד או לקוח" loading="lazy"></button><button class="shot" type="button" aria-label="הגדלת צילום מסך 7"><img src="assets/testi/t07.jpg" alt="צילום מסך של המלצה מתלמיד או לקוח" loading="lazy"></button><button class="shot" type="button" aria-label="הגדלת צילום מסך 9"><img src="assets/testi/t09.jpg" alt="צילום מסך של המלצה מתלמיד או לקוח" loading="lazy"></button><button class="shot" type="button" aria-label="הגדלת צילום מסך 10"><img src="assets/testi/t10.jpg" alt="צילום מסך של המלצה מתלמיד או לקוח" loading="lazy"></button><button class="shot" type="button" aria-label="הגדלת צילום מסך 11"><img src="assets/testi/t11.jpg" alt="צילום מסך של המלצה מתלמיד או לקוח" loading="lazy"></button><button class="shot" type="button" aria-label="הגדלת צילום מסך 15"><img src="assets/testi/t15.jpg" alt="צילום מסך של המלצה מתלמיד או לקוח" loading="lazy"></button><button class="shot" type="button" aria-label="הגדלת צילום מסך 16"><img src="assets/testi/t16.jpg" alt="צילום מסך של המלצה מתלמיד או לקוח" loading="lazy"></button><button class="shot" type="button" aria-label="הגדלת צילום מסך 17"><img src="assets/testi/t17.jpg" alt="צילום מסך של המלצה מתלמיד או לקוח" loading="lazy"></button><button class="shot" type="button" aria-label="הגדלת צילום מסך 18"><img src="assets/testi/t18.jpg" alt="צילום מסך של המלצה מתלמיד או לקוח" loading="lazy"></button><button class="shot" type="button" aria-label="הגדלת צילום מסך 19"><img src="assets/testi/t19.jpg" alt="צילום מסך של המלצה מתלמיד או לקוח" loading="lazy"></button><button class="shot" type="button" aria-label="הגדלת צילום מסך 20"><img src="assets/testi/t20.jpg" alt="צילום מסך של המלצה מתלמיד או לקוח" loading="lazy"></button></div>
       </div>
     </section>
 
@@ -570,6 +645,7 @@
   </footer>
 
   <dialog class="lightbox" aria-label="צילום מסך מוגדל"><button class="lightbox__close" type="button" aria-label="סגירה">×</button><img alt=""></dialog>
+  <dialog class="lightbox vidbox" aria-label="המלצה מצולמת"><button class="lightbox__close" type="button" aria-label="סגירה">×</button><video controls playsinline preload="none"></video><p class="vidbox__fail" hidden>הסרטון לא נטען. ייתכן שסינון האינטרנט חסם אותו. <a target="_blank" rel="noopener" href="#">לפתיחת הסרטון בחלון נפרד</a></p></dialog>
 
   <!-- וואטסאפ צף -->
   <a class="wa-float" data-edit-wa href="https://wa.me/972504227200" aria-label="שליחת הודעה בוואטסאפ">
