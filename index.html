@@ -22,7 +22,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Heebo:wght@400;500;700;800&family=Rubik:wght@700;800;900&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="style.css?v=13">
+  <link rel="stylesheet" href="style.css?v=14">
   <script>document.documentElement.classList.add('js');</script>
   <script src="config.js?v=3"></script>
   <script src="content.js?v=10" defer></script>
@@ -39,7 +39,7 @@
       </a>
       <div class="nav__links">
         <a href="#for">למי זה</a>
-        <!-- <a href="#meetings">המפגשים</a> מוסתר זמנית -->
+        <a href="#meetings">המפגשים</a>
         <a href="#tracks">המסלולים</a>
         <a href="#price">מחיר ותאריכים</a>
         <a href="#faq">שאלות</a>
@@ -310,34 +310,35 @@
     </section>
 
     <!-- 12 המפגשים -->
-    <!-- מוסתר זמנית לבקשת אלחנן (19.12) עד שיוחלט מה כותבים בסילבוס. להחזרה: למחוק את hidden ואת style -->
-    <section class="section meetings" id="meetings" data-section="12 המפגשים" hidden style="display:none">
+    <!-- ציר הזמן של המפגשים -->
+    <section class="section" id="meetings" data-section="מה קורה בהכשרה">
       <div class="wrap">
-        <div class="head rv">
-          <span class="eyebrow" data-edit="meet.eyebrow" data-label="תווית מעל הכותרת">מה לומדים בהכשרה?</span>
-          <h2 class="title"><span data-edit="meet.title1" data-label="כותרת, התחלה">12 מפגשים,</span> <em data-edit="meet.title2" data-label="כותרת, מילים מודגשות">צעד אחרי צעד</em></h2>
+        <div class="head head--center rv">
+          <span class="eyebrow" data-edit="tlh.eyebrow" data-label="תווית מעל הכותרת">מה לומדים בהכשרה?</span>
+          <h2 class="title"><span data-edit="tlh.title1" data-label="כותרת, התחלה">מה קורה בהכשרה,</span> <em data-edit="tlh.title2" data-label="כותרת, מילים מודגשות">מפגש אחרי מפגש</em></h2>
         </div>
-
-        <div class="route" aria-hidden="true">
-          <svg class="route__line" viewBox="0 0 1000 40" preserveAspectRatio="none"><path d="M0 20 C 160 0 300 40 500 20 S 840 0 1000 20"/></svg>
-          <svg class="route__flag" viewBox="0 0 24 24"><path d="M5 21V4"/><path d="M5 4h12l-2.5 4L17 12H5"/></svg>
-          <svg class="route__pin" viewBox="0 0 32 40"><path class="pin__body" d="M16 39s13-13.2 13-23A13 13 0 0 0 3 16c0 9.8 13 23 13 23z"/><circle class="pin__dot" cx="16" cy="16" r="5"/></svg>
-        </div>
-
-        <ol class="meets">
-          <li class="meet rv"><span class="meet__num">01</span><div><span class="meet__tag" data-edit="m1.tag" data-label="מפגש 1, תגית">פרונטלי · פתיחה</span><h3 data-edit="m1.t" data-label="מפגש 1, נושא">מנכ"ל הבית: מה זה אימון כלכלי</h3><p data-edit="m1.p" data-label="מפגש 1, הסבר" data-type="long">השיטה כולה במבט אחד: מה ההבדל בין יועץ לבין מאמן כלכלי. מודעות עצמית והיכרות ראשונית: מה המצב שלנו?</p></div></li>
-          <li class="meet rv"><span class="meet__num">02</span><div><span class="meet__tag" data-edit="m2.tag" data-label="מפגש 2, תגית">הרצון</span><h3 data-edit="m2.t" data-label="מפגש 2, נושא">למה לשנות? המנוע הפנימי</h3><p data-edit="m2.p" data-label="מפגש 2, הסבר" data-type="long">איך מגיעים לרצון העמוק, זה שמחזיק שינוי לאורך זמן. מיומנות: הקשבה פעילה ושאלות פתוחות.</p></div></li>
-          <li class="meet rv"><span class="meet__num">03</span><div><span class="meet__tag" data-edit="m3.tag" data-label="מפגש 3, תגית">היעד</span><h3 data-edit="m3.t" data-label="מפגש 3, נושא">לאן אתם רוצים להגיע</h3><p data-edit="m3.p" data-label="מפגש 3, הסבר" data-type="long">חזון ו"האני העתידי": יעד כתוב ומדיד. מיומנות: בניית חזון משותף עם זוג, גם כשיש ביניהם פערים.</p></div></li>
-          <li class="meet rv"><span class="meet__num">04</span><div><span class="meet__tag" data-edit="m4.tag" data-label="מפגש 4, תגית">נקודת המוצא</span><h3 data-edit="m4.t" data-label="מפגש 4, נושא">איפה אתם עומדים? חלק א'</h3><p data-edit="m4.p" data-label="מפגש 4, הסבר" data-type="long">מיפוי ההוצאות: כמה עולה לנו חודש? ובניית תמונת מצב כלכלית.</p></div></li>
-          <li class="meet rv"><span class="meet__num">05</span><div><span class="meet__tag" data-edit="m5.tag" data-label="מפגש 5, תגית">נקודת המוצא</span><h3 data-edit="m5.t" data-label="מפגש 5, נושא">איפה אתם עומדים? חלק ב'</h3><p data-edit="m5.p" data-label="מפגש 5, הסבר" data-type="long">הוצאות משתנות ושנתיות, חובות ונכסים, ואיפה בדיוק נמצא הפער. מיומנות: להציג את המצב כך שירצו לפעול ולא יתייאשו.</p></div></li>
-          <li class="meet rv"><span class="meet__num">06</span><div><span class="meet__tag" data-edit="m6.tag" data-label="מפגש 6, תגית">הדרך · מתחילים ללוות משפחה</span><h3 data-edit="m6.t" data-label="מפגש 6, נושא">איך מגדילים הכנסות</h3><p data-edit="m6.p" data-label="מפגש 6, הסבר" data-type="long">איך מבקשים העלאה, אילו זכויות מגיעות לכם ועוד לא מימשתם, ו-16 רעיונות להכנסה נוספת. כולל סימולציה עם משוב.</p></div></li>
-          <li class="meet rv"><span class="meet__num">07</span><div><span class="meet__tag" data-edit="m7.tag" data-label="מפגש 7, תגית">הדרך</span><h3 data-edit="m7.t" data-label="מפגש 7, נושא">לסתום את "החור שבדלי"</h3><p data-edit="m7.p" data-label="מפגש 7, הסבר" data-type="long">איפה הכסף דולף, ואיך מוזילים גם הוצאות הכרחיות. מיומנות: בניית תוכנית איזון ללקוח.</p></div></li>
-          <li class="meet rv"><span class="meet__num">08</span><div><span class="meet__tag" data-edit="m8.tag" data-label="מפגש 8, תגית">הדרך</span><h3 data-edit="m8.t" data-label="מפגש 8, נושא">משאבות הכסף הסמויות</h3><p data-edit="m8.p" data-label="מפגש 8, הסבר" data-type="long">למה מוציאים יותר ממה שתכננו, ואיך בונים הרגלים שעובדים כמעט לבד. מיומנות: לזהות דפוסים ולנהל התנגדויות.</p></div></li>
-          <li class="meet rv"><span class="meet__num">09</span><div><span class="meet__tag" data-edit="m9.tag" data-label="מפגש 9, תגית">הדרך</span><h3 data-edit="m9.t" data-label="מפגש 9, נושא">תקציב: "סדר הוצאה הוא חצי פרנסה"</h3><p data-edit="m9.p" data-label="מפגש 9, הסבר" data-type="long">תקציב חודשי, שנתי ורב־שנתי ושיטת המעטפות, כולל סדנה לבניית תקציב עם לקוח.</p></div></li>
-          <li class="meet rv"><span class="meet__num">10</span><div><span class="meet__tag" data-edit="m10.tag" data-label="מפגש 10, תגית">התמדה</span><h3 data-edit="m10.t" data-label="מפגש 10, נושא">גם כשההתלהבות נגמרת</h3><p data-edit="m10.p" data-label="מפגש 10, הסבר" data-type="long">אמצעי תשלום, דחיינות ואפקטיביות, ומה עושים כשלקוח נתקע. מיומנות: מבנה של פגישת מעקב.</p></div></li>
-          <li class="meet rv"><span class="meet__num">11</span><div><span class="meet__tag" data-edit="m11.tag" data-label="מפגש 11, תגית">עסק · עם מרצה אורח</span><h3 data-edit="m11.t" data-label="מפגש 11, נושא">מהידע לפרנסה</h3><p data-edit="m11.p" data-label="מפגש 11, הסבר" data-type="long">איך מנהלים שיחת התאמה, עונים על התנגדויות, מתמחרים ומביאים את עשרת הלקוחות הראשונים.</p></div></li>
-          <li class="meet meet--final rv"><span class="meet__num">12</span><div><span class="meet__tag" data-edit="m12.tag" data-label="מפגש 12, תגית">פרונטלי · סיום</span><h3 data-edit="m12.t" data-label="מפגש 12, נושא">רואים את הדרך שעשיתם</h3><p data-edit="m12.p" data-label="מפגש 12, הסבר" data-type="long">במסלול המקצועי תציגו את המשפחה שליוויתם, ובמסלול האישי תראו כמה התקדמתם מאז המפגש הראשון. בסוף: מבחן מסכם וחלוקת תעודות.</p></div></li>
+        <div class="tl-part rv"><b data-edit="tlp1.t" data-label="חלק 1, שם">חלק א: הבית שלכם</b><span data-edit="tlp1.s" data-label="חלק 1, הסבר">6 מפגשים על הכסף שלכם</span></div>
+        <ol class="tl">
+          <li class="rv key"><span class="tl__num">1</span><div class="tl__card"><span class="tl__tag" data-edit="tl1.tag" data-label="מפגש 1, תגית">פנים אל פנים</span><h3 data-edit="tl1.t" data-label="מפגש 1, שם">אם תרצו, אין זו אגדה</h3><ul class="tl__list"><li data-edit="tl1.i1" data-label="מפגש 1, נושא 1">מבוא לקורס</li><li data-edit="tl1.i2" data-label="מפגש 1, נושא 2">מודל הנהג: למה? מה? איך?</li><li data-edit="tl1.i3" data-label="מפגש 1, נושא 3">הרגלים והתנהלות</li><li data-edit="tl1.i4" data-label="מפגש 1, נושא 4">הרצון לשינוי, המחיר והתועלת</li><li data-edit="tl1.i5" data-label="מפגש 1, נושא 5">יצירת חזון כלכלי ודיוקו</li></ul></div></li>
+          <li class="rv"><span class="tl__num">2</span><div class="tl__card"><h3 data-edit="tl2.t" data-label="מפגש 2, שם">מה המצב?</h3><ul class="tl__list"><li data-edit="tl2.i1" data-label="מפגש 2, נושא 1">איסוף נתונים לתמונת מצב מדויקת</li><li data-edit="tl2.i2" data-label="מפגש 2, נושא 2">הכנסות חודשיות, גם משתנות</li><li data-edit="tl2.i3" data-label="מפגש 2, נושא 3">הוצאות קבועות</li><li data-edit="tl2.i4" data-label="מפגש 2, נושא 4">הוצאות והכנסות שנתיות: חגים וחופשות</li><li data-edit="tl2.i5" data-label="מפגש 2, נושא 5">חובות, נכסים והתחייבויות</li></ul></div></li>
+          <li class="rv"><span class="tl__num">3</span><div class="tl__card"><h3 data-edit="tl3.t" data-label="מפגש 3, שם">יצירת שינוי: הגדלת הכנסות</h3><ul class="tl__list"><li data-edit="tl3.i1" data-label="מפגש 3, נושא 1">הכנסות מדומות והעלאת שכר</li><li data-edit="tl3.i2" data-label="מפגש 3, נושא 2">מיצוי זכויות והטבות</li><li data-edit="tl3.i3" data-label="מפגש 3, נושא 3">השלמת הכנסה</li><li data-edit="tl3.i4" data-label="מפגש 3, נושא 4">מקורות הכנסה נוספים</li></ul></div></li>
+          <li class="rv"><span class="tl__num">4</span><div class="tl__card"><h3 data-edit="tl4.t" data-label="מפגש 4, שם">הזמן לייעל הוצאות</h3><ul class="tl__list"><li data-edit="tl4.i1" data-label="מפגש 4, נושא 1">זיהוי הוצאות מיותרות</li><li data-edit="tl4.i2" data-label="מפגש 4, נושא 2">הוזלת הוצאות הכרחיות</li><li data-edit="tl4.i3" data-label="מפגש 4, נושא 3">קנייה חכמה</li><li data-edit="tl4.i4" data-label="מפגש 4, נושא 4">מסלולי חיסכון בתקופות של הוצאות חריגות</li></ul></div></li>
+          <li class="rv"><span class="tl__num">5</span><div class="tl__card"><h3 data-edit="tl5.t" data-label="מפגש 5, שם">בחכמה יבנה בית: תקציב</h3><ul class="tl__list"><li data-edit="tl5.i1" data-label="מפגש 5, נושא 1">מהו תקציב ולמה הוא חשוב</li><li data-edit="tl5.i2" data-label="מפגש 5, נושא 2">איך בונים תקציב נכון ומדויק</li><li data-edit="tl5.i3" data-label="מפגש 5, נושא 3">כלכלה התנהגותית</li><li data-edit="tl5.i4" data-label="מפגש 5, נושא 4">אמצעי תשלום: יתרונות וחסרונות</li></ul></div></li>
+          <li class="rv"><span class="tl__num">6</span><div class="tl__card"><h3 data-edit="tl6.t" data-label="מפגש 6, שם">כרית ביטחון</h3><p data-edit="tl6.sub" data-label="מפגש 6, תת שם">כסף בצד ליום שבו משהו משתבש</p><ul class="tl__list"><li data-edit="tl6.i1" data-label="מפגש 6, נושא 1">קרן חירום</li><li data-edit="tl6.i2" data-label="מפגש 6, נושא 2">חיסכון לטווח קצר וארוך</li></ul></div></li>
         </ol>
+        <div class="tl-part rv"><b data-edit="tlp2.t" data-label="חלק 2, שם">חלק ב: ההכשרה המקצועית</b><span data-edit="tlp2.s" data-label="חלק 2, הסבר">6 מפגשים ללמוד ללוות משפחות</span></div>
+        <ol class="tl">
+          <li class="rv key"><span class="tl__num">7</span><div class="tl__card"><span class="tl__tag" data-edit="tl7.tag" data-label="מפגש 7, תגית">מתחילים ללוות משפחה</span><h3 data-edit="tl7.t" data-label="מפגש 7, שם">איך מלווים משפחה</h3><ul class="tl__list"><li data-edit="tl7.i1" data-label="מפגש 7, נושא 1">הקשבה ושאלת שאלות</li><li data-edit="tl7.i2" data-label="מפגש 7, נושא 2">עבודה עם זוג</li><li data-edit="tl7.i3" data-label="מפגש 7, נושא 3">מתחילים ללוות משפחה ראשונה</li></ul></div></li>
+          <li class="rv"><span class="tl__num">8</span><div class="tl__card"><h3 data-edit="tl8.t" data-label="מפגש 8, שם">מתמונת מצב לתוכנית</h3><ul class="tl__list"><li data-edit="tl8.i1" data-label="מפגש 8, נושא 1">קוראים את המספרים של המשפחה</li><li data-edit="tl8.i2" data-label="מפגש 8, נושא 2">מוצאים איפה הפער</li><li data-edit="tl8.i3" data-label="מפגש 8, נושא 3">בונים תוכנית ותקציב יחד</li></ul></div></li>
+          <li class="rv"><span class="tl__num">9</span><div class="tl__card"><h3 data-edit="tl9.t" data-label="מפגש 9, שם">כשמשפחה נתקעת</h3><ul class="tl__list"><li data-edit="tl9.i1" data-label="מפגש 9, נושא 1">התנגדויות</li><li data-edit="tl9.i2" data-label="מפגש 9, נושא 2">התמדה ופגישות מעקב</li><li data-edit="tl9.i3" data-label="מפגש 9, נושא 3">מתי מפנים לבעל מקצוע</li></ul></div></li>
+          <li class="rv"><span class="tl__num">10</span><div class="tl__card"><span class="tl__tag" data-edit="tl10.tag" data-label="מפגש 10, תגית">מרצה חיצוני</span><h3 data-edit="tl10.t" data-label="מפגש 10, שם">תלושים, ביטוחים, פנסיה ושוק ההון</h3><ul class="tl__list"><li data-edit="tl10.i1" data-label="מפגש 10, נושא 1">היכרות עם התחומים</li><li data-edit="tl10.i2" data-label="מפגש 10, נושא 2">מתי מפנים למומחה</li></ul></div></li>
+          <li class="rv"><span class="tl__num">11</span><div class="tl__card"><h3 data-edit="tl11.t" data-label="מפגש 11, שם">שיווק ולקוחות ראשונים</h3><ul class="tl__list"><li data-edit="tl11.i1" data-label="מפגש 11, נושא 1">שיחת התאמה</li><li data-edit="tl11.i2" data-label="מפגש 11, נושא 2">תמחור</li><li data-edit="tl11.i3" data-label="מפגש 11, נושא 3">איך מביאים לקוחות</li></ul></div></li>
+          <li class="rv key"><span class="tl__num">12</span><div class="tl__card"><span class="tl__tag" data-edit="tl12.tag" data-label="מפגש 12, תגית">פנים אל פנים · תעודות</span><h3 data-edit="tl12.t" data-label="מפגש 12, שם">מפגש סיום</h3><ul class="tl__list"><li data-edit="tl12.i1" data-label="מפגש 12, נושא 1">הצגת המשפחה שליוויתם</li><li data-edit="tl12.i2" data-label="מפגש 12, נושא 2">מבחן מסכם</li><li data-edit="tl12.i3" data-label="מפגש 12, נושא 3">תעודות</li></ul></div></li>
+        </ol>
+        <div class="tl-between rv">
+          <b data-edit="tlb.t" data-label="בין המפגשים, כותרת">ובין המפגשים</b>
+          <span data-edit="tlb.p" data-label="בין המפגשים, הסבר">מפגש שאלות שבועי בזום</span>
+        </div>
       </div>
     </section>
 

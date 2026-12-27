@@ -474,3 +474,30 @@ section[id] { scroll-margin-top: 90px; }
 .shot[hidden] { display: none; }
 .vid__open--noimg img { visibility: hidden; }
 .vid__alt { font-family: inherit; position: absolute; inset: 0 0 56px; display: grid; place-items: center; padding: 16px; color: #fff; font-size: 26px; font-weight: 800; text-align: center; }
+
+/* ציר הזמן של המפגשים */
+.tl { list-style: none; margin: 0 auto; padding: 0; max-width: 980px; position: relative; }
+.tl::before { content: ""; position: absolute; top: 8px; bottom: 8px; right: 25px; width: 4px; border-radius: 4px; background: linear-gradient(var(--teal), var(--yellow)); }
+.tl > li { position: relative; padding: 0 74px 22px 0; }
+.tl__num { position: absolute; top: 14px; right: 0; width: 54px; height: 54px; border-radius: 50%; display: grid; place-items: center; font-family: var(--font-head); font-weight: 900; font-size: 21px; color: var(--ink); background: #fff; border: 4px solid var(--teal); box-shadow: 0 0 0 6px var(--bg); z-index: 1; }
+.tl__card { background: #fff; border: 1px solid var(--line); border-radius: 22px; padding: 18px 22px; box-shadow: 0 14px 34px color-mix(in srgb, var(--ink) 9%, transparent); }
+.tl__card h3 { font-size: 21px; color: var(--ink); }
+.tl__card p { margin-top: 4px; font-size: 16px; font-weight: 700; color: var(--teal-d); }
+.tl__list { margin: 8px 0 0; padding: 0 18px 0 0; list-style: disc; font-size: 16px; color: var(--muted); }
+.tl__tag { display: inline-block; margin-bottom: 8px; padding: 3px 12px; border-radius: 999px; font-size: 16px; font-weight: 800; background: var(--pastel-b); color: var(--teal-d); }
+.tl > li.key .tl__num { background: var(--yellow); border-color: var(--green-d); }
+.tl > li.key .tl__card { background: var(--pastel-a); border-color: var(--yellow); }
+.tl > li.key .tl__tag { background: #fff; color: var(--green-d); }
+.tl-part { max-width: 980px; margin: 34px auto 26px; padding: 16px 22px; border-radius: 22px; background: var(--pastel-b); text-align: center; }
+.tl-part b { display: block; font-family: var(--font-head); font-size: 26px; color: var(--ink); }
+.tl-part span { font-size: 17px; color: var(--muted); }
+.tl-between { max-width: 980px; margin: 14px auto 0; padding: 22px 26px; border-radius: 22px; background: var(--dark); color: #fff; text-align: center; }
+.tl-between b { display: block; margin-bottom: 4px; font-family: var(--font-head); font-size: 21px; }
+@media (min-width: 860px) {
+  .tl::before { right: calc(50% - 2px); }
+  .tl > li { width: 50%; margin-bottom: -20px; min-height: 120px; }
+  .tl > li:nth-child(odd) { padding: 0 0 22px 56px; }
+  .tl > li:nth-child(odd) .tl__num { right: auto; left: -27px; }
+  .tl > li:nth-child(even) { margin-right: 50%; padding: 0 56px 22px 0; }
+  .tl > li:nth-child(even) .tl__num { right: -27px; }
+}
