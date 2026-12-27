@@ -471,3 +471,6 @@ section[id] { scroll-margin-top: 90px; }
 .vidbox__fail { padding: 16px; background: #fff; font-size: 17px; text-align: center; }
 @media (min-width: 640px) { .vids { grid-template-columns: repeat(2, 1fr); } }
 @media (min-width: 1000px) { .vids { grid-template-columns: repeat(3, 1fr); } }
+.shot[hidden] { display: none; }
+.vid__open--noimg img { visibility: hidden; }
+.vid__alt { position: absolute; inset: 0 0 56px; display: grid; place-items: center; padding: 16px; color: #fff; font-size: 26px; font-weight: 800; text-align: center; }

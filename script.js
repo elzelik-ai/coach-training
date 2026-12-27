@@ -57,3 +57,23 @@ document.addEventListener('DOMContentLoaded', () => {
     more.hidden = true;
   });
 });
+
+// סינון אינטרנט מחליף לפעמים תמונה בתמונה ריקה (פיקסל אחד). לא משאירים מסגרת ריקה.
+document.addEventListener('DOMContentLoaded', () => {
+  const watch = (img, onBlocked) => {
+    const check = () => { if (img.naturalWidth < 3) onBlocked(); };
+    if (img.complete && img.naturalWidth) check();
+    img.addEventListener('load', check);
+    img.addEventListener('error', onBlocked);
+  };
+  document.querySelectorAll('.shot img').forEach(img => watch(img, () => { img.closest('.shot').hidden = true; }));
+  document.querySelectorAll('.vid__open img').forEach(img => watch(img, () => {
+    const b = img.closest('.vid__open');
+    if (b.classList.contains('vid__open--noimg')) return;
+    b.classList.add('vid__open--noimg');
+    const name = document.createElement('span');
+    name.className = 'vid__alt';
+    name.textContent = img.alt;
+    b.append(name);
+  }));
+});
