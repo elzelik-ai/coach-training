@@ -67,6 +67,10 @@ document.addEventListener('DOMContentLoaded', () => {
     img.addEventListener('error', onBlocked);
   };
   document.querySelectorAll('.shot img').forEach(img => watch(img, () => { img.closest('.shot').hidden = true; }));
+  document.querySelectorAll('.client__logo img').forEach(img => watch(img, () => {
+    const mark = document.querySelector('.client__mark');
+    if (mark && img.parentNode) img.replaceWith(mark.cloneNode(true));
+  }));
   document.querySelectorAll('.vid__open img').forEach(img => watch(img, () => {
     const b = img.closest('.vid__open');
     if (b.classList.contains('vid__open--noimg')) return;

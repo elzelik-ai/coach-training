@@ -455,7 +455,7 @@ section[id] { scroll-margin-top: 90px; }
 
 /* המלצות מצולמות */
 .vids { list-style: none; margin: 0; padding: 0; display: grid; gap: 22px 18px; }
-.vid__open { position: relative; display: block; width: 100%; padding: 0; border: 0; border-radius: 22px; overflow: hidden; background: var(--ink); cursor: pointer; box-shadow: 0 18px 45px -22px color-mix(in srgb, var(--ink) 45%, transparent); }
+.vid__open { font-family: inherit; position: relative; display: block; width: 100%; padding: 0; border: 0; border-radius: 22px; overflow: hidden; background: var(--ink); cursor: pointer; box-shadow: 0 18px 45px -22px color-mix(in srgb, var(--ink) 45%, transparent); }
 .vid__open img { display: block; width: 100%; aspect-ratio: 16 / 9; object-fit: cover; transition: transform .3s; }
 .vid__open:hover img { transform: scale(1.03); }
 .vid__play { position: absolute; inset: auto auto 14px 14px; display: grid; place-items: center; width: 56px; height: 56px; border-radius: 50%; background: var(--yellow); color: #fff; }
@@ -473,4 +473,4 @@ section[id] { scroll-margin-top: 90px; }
 @media (min-width: 1000px) { .vids { grid-template-columns: repeat(3, 1fr); } }
 .shot[hidden] { display: none; }
 .vid__open--noimg img { visibility: hidden; }
-.vid__alt { position: absolute; inset: 0 0 56px; display: grid; place-items: center; padding: 16px; color: #fff; font-size: 26px; font-weight: 800; text-align: center; }
+.vid__alt { font-family: inherit; position: absolute; inset: 0 0 56px; display: grid; place-items: center; padding: 16px; color: #fff; font-size: 26px; font-weight: 800; text-align: center; }
