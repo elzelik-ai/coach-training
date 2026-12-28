@@ -562,3 +562,8 @@ section[id] { scroll-margin-top: 90px; }
 .lead__submit { white-space: normal; max-width: 100%; }
 
 .ptable [hidden] { display: none; }
+
+.hero__who { display: inline-block; margin-top: 16px; padding: 8px 18px; border-radius: 14px; background: color-mix(in srgb, var(--yellow) 24%, #fff); font-size: clamp(17px, 1.7vw, 20px); font-weight: 800; line-height: 1.45; }
+.hero__who + .hero__sub { margin-top: 16px; }
+.where__p { margin-top: 8px; font-weight: 700; }
+.facts--where { margin-top: 14px; }
