@@ -341,7 +341,7 @@ ul, ol { list-style: none; margin: 0; padding: 0; }
   .nav__links { display: flex; }
   .hero { padding: 170px 0 170px; }
   .hero__grid { grid-template-columns: 1.55fr 1fr; gap: 56px; }
-  .hero__title span:last-child, .hero__title span:first-child { white-space: nowrap; }
+  
   .for { grid-template-columns: 1fr 1.15fr; gap: 56px; align-items: center; }
   .for .head { margin-bottom: 0; }
   .outs { grid-template-columns: repeat(3, 1fr); }
@@ -403,7 +403,6 @@ ul, ol { list-style: none; margin: 0; padding: 0; }
 
 /* תגית "מסלול מקצועי" על כרטיסי תועלת */
 .out { position: relative; }
-.out--pro::after { content: "מסלול מקצועי"; position: absolute; top: 18px; left: 18px; padding: 3px 12px; border-radius: 999px; font-size: 13px; font-weight: 800; color: var(--teal-d); background: var(--pastel-b); }
 
 /* פחות מתאים */
 .notfor { margin-top: 20px; padding: 22px 26px; border-radius: 24px; border: 2px dashed var(--line); background: transparent; }
@@ -463,7 +462,7 @@ section[id] { scroll-margin-top: 90px; }
 .vid__time { position: absolute; bottom: 14px; right: 14px; padding: 3px 10px; border-radius: 99px; background: rgb(20 24 28 / .75); color: #fff; font-size: 15px; font-weight: 700; }
 .vid__quote { margin-top: 14px; font-size: 18px; font-weight: 500; line-height: 1.5; }
 .vid__name { margin-top: 4px; font-size: 16px; font-weight: 800; color: var(--muted); }
-.vids:not(.vids--all) .vid:nth-child(n+7) { display: none; }
+.vids:not(.vids--all) .vid:nth-child(n+5) { display: none; }
 .vids__foot { margin: 30px 0 64px; text-align: center; }
 .vidbox { width: min(94vw, 960px); overflow: hidden; background: #000; }
 .vidbox .lightbox__close { position: absolute; z-index: 2; top: 0; left: 0; float: none; background: rgb(20 24 28 / .75); }
@@ -501,3 +500,54 @@ section[id] { scroll-margin-top: 90px; }
   .tl > li:nth-child(even) { margin-right: 50%; padding: 0 56px 22px 0; }
   .tl > li:nth-child(even) .tl__num { right: -27px; }
 }
+
+/* ---------- עדכון 28.12: תוכנית אחת ---------- */
+.hero__title { font-size: clamp(33px, 4.3vw, 54px); }
+.hero__lead { margin-top: 20px; font-family: var(--font-head); font-size: clamp(20px, 2.2vw, 25px); font-weight: 700; line-height: 1.45; max-width: 34ch; }
+.hero__lead + .hero__sub { margin-top: 16px; }
+.hero__sub { font-size: clamp(17px, 1.6vw, 19px); max-width: 52ch; }
+.hero__sub + .hero__sub { margin-top: 12px; }
+.hero__punch { margin-top: 16px; font-size: clamp(17px, 1.6vw, 19px); font-weight: 700; line-height: 1.6; max-width: 50ch; }
+.imagine { display: grid; gap: 32px; align-items: center; }
+.imagine .head { margin-bottom: 0; }
+.imagine__list { display: grid; gap: 12px; margin-top: 24px; font-size: 19px; font-weight: 700; }
+.imagine__list li { padding-inline-start: 18px; border-inline-start: 5px solid var(--teal); }
+.imagine__card { display: grid; gap: 16px; padding: 34px 28px; border-radius: 30px; background: #fff; border: 1.5px solid var(--line); box-shadow: var(--shadow-card); font-size: 19px; line-height: 1.7; }
+.imagine__big { font-family: var(--font-head); font-size: 22px; font-weight: 700; line-height: 1.5; }
+.vids__more { white-space: normal; }
+@media (min-width: 1000px) { .vids:not(.vids--all) { grid-template-columns: repeat(4, 1fr); } .imagine { grid-template-columns: 1.1fr 1fr; gap: 56px; } }
+.more-box:not(.more-box--all) .quote:nth-child(n+4), .more-box:not(.more-box--all) .shots-head, .more-box:not(.more-box--all) .shots { display: none; }
+.more-foot { margin-bottom: 0; margin-top: 44px; }
+.more-foot[hidden] { display: none; }
+.practice { display: grid; gap: 20px; max-width: 1040px; margin: 0 auto; font-size: 19px; line-height: 1.7; }
+.practice__story, .practice__how { display: grid; gap: 14px; align-content: center; padding: 34px 28px; border-radius: 30px; }
+.practice__story { background: var(--pastel-b); }
+.practice__how { background: #fff; border: 1.5px solid var(--line); }
+.practice__big { font-family: var(--font-head); font-size: clamp(24px, 2.6vw, 30px); font-weight: 900; line-height: 1.3; }
+.practice__strong { font-weight: 800; }
+.practice__note { padding-top: 14px; border-top: 1.5px dashed var(--line); font-size: 17px; color: var(--muted); }
+@media (min-width: 860px) { .practice { grid-template-columns: 1fr 1.15fr; } }
+.sys-shots { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; position: relative; z-index: 1; max-width: 760px; width: 100%; margin: 0 auto; }
+.sys-shot { margin: 0; }
+.sys-note { position: relative; z-index: 1; text-align: center; font-size: 16px; color: var(--muted); }
+@media (min-width: 1000px) { .sys-shots, .sys-note { grid-column: 1 / -1; } }
+.track h3 { font-size: clamp(23px, 2.3vw, 27px); line-height: 1.3; }
+.tracks--3 { max-width: none; }
+@media (min-width: 720px) { .tracks--3 { grid-template-columns: 1fr; } }
+@media (min-width: 900px) { .tracks--3 { grid-template-columns: repeat(3, 1fr); } }
+.use-foot { max-width: 34ch; margin: 34px auto 0; text-align: center; font-family: var(--font-head); font-size: clamp(20px, 2.2vw, 24px); font-weight: 700; line-height: 1.5; }
+.about__p--strong { font-weight: 700; color: var(--ink); }
+.worth { margin-bottom: 56px; text-align: center; }
+.worth__grid { display: grid; gap: 18px; max-width: 980px; margin: 28px auto 0; }
+.worth__grid p { padding: 26px 24px; border-radius: 24px; background: #fff; border: 1.5px solid var(--line); font-size: 19px; line-height: 1.65; }
+.worth__end { max-width: 56ch; margin: 24px auto 0; font-size: 19px; font-weight: 700; line-height: 1.6; }
+@media (min-width: 720px) { .worth__grid { grid-template-columns: 1fr 1fr; } }
+.price__btn { white-space: normal; }
+.ptable { width: 100%; margin-top: 24px; border-collapse: collapse; font-size: 17px; }
+.ptable caption { padding-bottom: 10px; font-weight: 800; }
+.ptable th, .ptable td { padding: 12px 6px; border-top: 1.5px solid var(--line); text-align: center; }
+.ptable thead td, .ptable thead th { border-top: 0; font-size: 16px; }
+.ptable tbody th { text-align: start; font-weight: 700; }
+.ptable tbody td { font-weight: 800; white-space: nowrap; }
+.ptable tbody td:nth-child(2) { background: color-mix(in srgb, var(--yellow) 18%, transparent); }
+@media (max-width: 719px) { .wrap.system { width: calc(100% - 28px); padding: 32px 20px; } }

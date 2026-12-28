@@ -110,8 +110,8 @@
     const ago = min => new Date(Date.now() - min * 60000).toISOString();
     const leads = S.demo.getLeads();
     leads.push(
-      { id: 'demo-1', created_at: ago(25), name: 'משה לוי (דוגמה)', phone: '050-1234567', service: 'מסלול מקצועי', message: 'אני מלווה זוגות צעירים בקהילה ורוצה כלים מסודרים', status: 'חדש' },
-      { id: 'demo-2', created_at: ago(60 * 26), name: 'יוסי כהן (דוגמה)', phone: '052-7654321', service: 'מסלול אישי', message: 'רוצה קודם לסדר את הבית שלנו', status: 'בטיפול' },
+      { id: 'demo-1', created_at: ago(25), name: 'משה לוי (דוגמה)', phone: '050-1234567', service: 'אני רוצה לרכוש מקצוע ולהגדיל הכנסות', message: 'אני מלווה זוגות צעירים בקהילה ורוצה כלים מסודרים', status: 'חדש' },
+      { id: 'demo-2', created_at: ago(60 * 26), name: 'יוסי כהן (דוגמה)', phone: '052-7654321', service: 'אני רוצה ללמוד לנהל את הכסף שלי בצורה מקצועית', message: 'רוצה קודם לסדר את הבית שלנו', status: 'בטיפול' },
       { id: 'demo-3', created_at: ago(60 * 24 * 3), name: 'מיכל אברהם (דוגמה)', phone: '054-1112233', service: 'עוד לא יודע', message: '', status: 'נסגר' }
     );
     S.demo.setLeads(leads);

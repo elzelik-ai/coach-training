@@ -81,3 +81,11 @@ document.addEventListener('DOMContentLoaded', () => {
     b.append(name);
   }));
 });
+
+// המלצות כתובות וצילומי מסך: מציגים שלוש, והשאר בלחיצה
+document.addEventListener('DOMContentLoaded', () => {
+  const box = document.querySelector('.more-box');
+  const btn = document.querySelector('.more-open');
+  if (!box || !btn) return;
+  btn.addEventListener('click', () => { box.classList.add('more-box--all'); btn.parentNode.hidden = true; });
+});

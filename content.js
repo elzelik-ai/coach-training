@@ -173,8 +173,8 @@
         const wa = digits(current('contact.whatsapp') || current('contact.phone'));
         if (wa) {
           const NL = String.fromCharCode(10);
-          const text = ['היי אלחנן, אשמח לבדיקת התאמה להכשרה.', 'שם: ' + lead.name, 'טלפון: ' + lead.phone, 'מייל: ' + lead.email,
-            lead.service ? 'מסלול: ' + lead.service : '', lead.message || ''].filter(Boolean).join(NL);
+          const text = ['שלום אלחנן, אשמח לבדיקת התאמה להכשרה.', 'שם: ' + lead.name, 'טלפון: ' + lead.phone, 'מייל: ' + lead.email,
+            lead.service ? 'מה מעניין אותי: ' + lead.service : '', lead.message || ''].filter(Boolean).join(NL);
           const url = 'https://wa.me/' + intl(wa) + '?text=' + encodeURIComponent(text);
           done.textContent = LIVE
             ? 'קיבלתי! אחזור אליכם בימים הקרובים. רוצים תשובה מהירה יותר? שלחו לי גם הודעה:'
