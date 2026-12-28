@@ -551,3 +551,5 @@ section[id] { scroll-margin-top: 90px; }
 .ptable tbody td { font-weight: 800; white-space: nowrap; }
 .ptable tbody td:nth-child(2) { background: color-mix(in srgb, var(--yellow) 18%, transparent); }
 @media (max-width: 719px) { .wrap.system { width: calc(100% - 28px); padding: 32px 20px; } }
+.hero__actions .btn { white-space: normal; }
+@media (max-width: 719px) { .hero__actions .btn { font-size: 17px; } }
