@@ -89,3 +89,8 @@ document.addEventListener('DOMContentLoaded', () => {
   if (!box || !btn) return;
   btn.addEventListener('click', () => { box.classList.add('more-box--all'); btn.parentNode.hidden = true; });
 });
+
+// קטע שמוסתר לבד אחרי תאריך (שעון ישראל)
+document.querySelectorAll('[data-until]').forEach(el => {
+  if (Date.now() >= Date.parse(el.dataset.until + 'T00:00:00+02:00')) el.hidden = true;
+});

@@ -259,6 +259,11 @@ ul, ol { list-style: none; margin: 0; padding: 0; }
 .price__anchor { margin-top: 10px; font-size: 16px; color: var(--muted); max-width: 34ch; margin-inline: auto; }
 .price__terms { display: grid; gap: 8px; margin: 22px 0 24px; padding: 18px 16px; border-radius: 20px; background: var(--surface); font-weight: 700; }
 .price__btn { width: 100%; }
+.later { margin: 0 0 24px; padding: 18px 18px 16px; border: 2px solid #8CB255; border-radius: 20px; background: #fff; text-align: center; }
+.later[hidden] { display: none; }
+.later h3 { font-size: 22px; margin-bottom: 6px; }
+.later p { font-size: 17px; }
+.later .later__s { margin-top: 8px; font-size: 16px; font-weight: 700; }
 .price__note { margin-top: 14px; font-size: 15px; color: var(--muted); }
 
 /* ---------- שאלות נפוצות ---------- */
@@ -553,3 +558,5 @@ section[id] { scroll-margin-top: 90px; }
 @media (max-width: 719px) { .wrap.system { width: calc(100% - 28px); padding: 32px 20px; } }
 .hero__actions .btn { white-space: normal; }
 @media (max-width: 719px) { .hero__actions .btn { font-size: 17px; } }
+
+.lead__submit { white-space: normal; max-width: 100%; }
