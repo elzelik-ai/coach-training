@@ -103,7 +103,7 @@ ul, ol { list-style: none; margin: 0; padding: 0; }
 .logo__text small { font-family: var(--font-body); font-size: 12px; font-weight: 700; color: var(--muted); margin-top: 3px; }
 .logo__img { height: 40px; width: auto; max-width: 160px; object-fit: contain; }
 .logo--has-img .logo__text { display: none; }
-.logo--light .logo__img { height: 54px; max-width: 200px; }
+.logo--light .logo__img { height: auto; width: 240px; max-width: 100%; }
 .logo--light .logo__text { color: #fff; }
 .nav__links { display: none; gap: 24px; font-size: 16px; font-weight: 700; }
 .nav__links a:hover { color: var(--teal-d); }
