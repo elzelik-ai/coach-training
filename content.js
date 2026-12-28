@@ -125,10 +125,13 @@
       if (!writeJSON(STORE.leads, leads)) throw new Error('storage');
       return;
     }
+    // בטבלה בענן אין עמודת מייל, ולכן המייל נשמר שם בתוך ההודעה
+    const { email, ...row } = lead;
+    if (email) row.message = ['מייל: ' + email, lead.message].filter(Boolean).join(' · ').slice(0, 1000);
     const res = await fetch(`${CFG.supabaseUrl}/rest/v1/leads`, {
       method: 'POST',
       headers: { ...headers(), Prefer: 'return=minimal' },
-      body: JSON.stringify(lead)
+      body: JSON.stringify(row)
     }).catch(() => null);
     // גם אם הענן לא זמין, הפנייה כבר נשלחה לגיליון הלידים ובמייל, ולכן לא מציגים שגיאה
     if ((!res || !res.ok) && !CFG.leadsHook) throw new Error('lead ' + (res ? res.status : 'net'));
@@ -149,10 +152,13 @@
       const name = field('name').value.trim();
       const phone = field('phone').value.trim();
       if (!name) { say('איך קוראים לך?', true); field('name').focus(); return; }
+      const email = field('email').value.trim();
       if (digits(phone).length < 9) { say('חסר מספר טלפון תקין', true); field('phone').focus(); return; }
+      if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) { say('חסרה כתובת מייל תקינה', true); field('email').focus(); return; }
       const lead = {
         name: name.slice(0, 80),
         phone: phone.slice(0, 20),
+        email: email.slice(0, 120),
         service: field('service').value.slice(0, 60) || null,
         message: field('message').value.trim().slice(0, 1000) || null
       };
@@ -167,7 +173,7 @@
         const wa = digits(current('contact.whatsapp') || current('contact.phone'));
         if (wa) {
           const NL = String.fromCharCode(10);
-          const text = ['היי אלחנן, אשמח לבדיקת התאמה להכשרה.', 'שם: ' + lead.name, 'טלפון: ' + lead.phone,
+          const text = ['היי אלחנן, אשמח לבדיקת התאמה להכשרה.', 'שם: ' + lead.name, 'טלפון: ' + lead.phone, 'מייל: ' + lead.email,
             lead.service ? 'מסלול: ' + lead.service : '', lead.message || ''].filter(Boolean).join(NL);
           const url = 'https://wa.me/' + intl(wa) + '?text=' + encodeURIComponent(text);
           done.textContent = LIVE
