@@ -560,3 +560,5 @@ section[id] { scroll-margin-top: 90px; }
 @media (max-width: 719px) { .hero__actions .btn { font-size: 17px; } }
 
 .lead__submit { white-space: normal; max-width: 100%; }
+
+.ptable [hidden] { display: none; }
