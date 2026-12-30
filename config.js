@@ -6,5 +6,7 @@ window.SITE_CONFIG = {
   supabaseUrl: 'https://tybldahjoojzbdrhrdvu.supabase.co',
   supabaseKey: 'sb_publishable_E9jo4r1WcTBSTsm20fqcfw_fhXS1Ssp',
   // סקריפט גוגל שמוסיף כל פנייה לגיליון הלידים ושולח מייל התראה
-  leadsHook: 'https://script.google.com/macros/s/AKfycbxslksVYmoWxxhUuDxs-yU4QulLVRRK2Snfzxnjrxyb69-O7UEPdx-Boqhcp_mpXZdrrw/exec'
+  leadsHook: 'https://script.google.com/macros/s/AKfycbxslksVYmoWxxhUuDxs-yU4QulLVRRK2Snfzxnjrxyb69-O7UEPdx-Boqhcp_mpXZdrrw/exec',
+  // מערכת הלידים ותיאום השיחות (הכתובת רק מקבלת פניות, ולא חושפת כלום)
+  crmHook: 'https://lechashev-mehadash.pages.dev/in/c6564fc9010e9c44783bc941'
 };
